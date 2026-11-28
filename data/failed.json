@@ -705,5 +705,12 @@
     "section": "فن",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-11-28 15:00:36 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-11-28 19:00:34 UTC"
   }
 ]

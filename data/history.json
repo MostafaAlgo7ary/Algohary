@@ -1181,5 +1181,19 @@
     "section": "طعام",
     "title": "ما يفضل الناس تفويضه في عيد الشكر لتخفيف الضغط",
     "added_at": "2026-11-28 17:00:33 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "added_at": "2026-11-28 19:00:34 UTC"
+  },
+  {
+    "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+    "source": "CNBC",
+    "section": "اقتصاد",
+    "title": "الإنفاق في الجمعة السوداء يزداد رغم الضغوط الاقتصادية",
+    "added_at": "2026-11-28 19:00:47 UTC"
   }
 ]
