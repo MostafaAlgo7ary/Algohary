@@ -684,5 +684,19 @@
     "section": "ألعاب",
     "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
     "failed_at": "2026-11-28 11:00:23 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/11/27/leonardos-uk-loss-shows-the-cost-of-renting-hotels/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (162 كلمة)",
+    "failed_at": "2026-11-28 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/cimetiere-marin-de-lherbaudiere",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-11-28 13:00:46 UTC"
   }
 ]
