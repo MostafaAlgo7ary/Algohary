@@ -775,5 +775,26 @@
     "section": "فن",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-11-29 15:00:28 UTC"
+  },
+  {
+    "link": "https://www.eater.com/23955316/host-gifts-holiday-thanksgiving-design-home-decor",
+    "source": "Eater",
+    "section": "طعام",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
+    "failed_at": "2026-11-29 17:00:33 UTC"
+  },
+  {
+    "link": "https://www.bonappetit.com/story/black-friday-kitchen-deals-11-29-2026",
+    "source": "Bon Appétit",
+    "section": "طعام",
+    "reason": "مقال المصدر طويل جدًا (1676 كلمة)",
+    "failed_at": "2026-11-29 17:00:33 UTC"
+  },
+  {
+    "link": "https://www.thekitchn.com/ina-garten-brownie-pudding-recipe-review-23855340?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+    "source": "The Kitchn",
+    "section": "طعام",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
+    "failed_at": "2026-11-29 17:00:33 UTC"
   }
 ]
