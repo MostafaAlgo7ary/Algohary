@@ -733,5 +733,19 @@
     "section": "رياضة",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-11-28 21:00:36 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "مقال المصدر قصير جدًا (217 كلمة)",
+    "failed_at": "2026-11-29 11:00:25 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-11-29 11:00:25 UTC"
   }
 ]
