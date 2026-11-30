@@ -817,5 +817,19 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (242 كلمة)",
     "failed_at": "2026-11-29 21:00:46 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-11-30 11:00:33 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-11-30 11:00:33 UTC"
   }
 ]
