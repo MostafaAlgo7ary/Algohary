@@ -852,5 +852,12 @@
     "section": "سفر",
     "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "failed_at": "2026-11-30 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/11/journey-through-taipei-with-a-curators-eye/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-11-30 15:00:28 UTC"
   }
 ]
