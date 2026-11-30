@@ -831,5 +831,26 @@
     "section": "ألعاب",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-11-30 11:00:33 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/11/30/airlines-say-saf-is-too-expensive-but-the-eu-asks-if-its-too-cheap/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (133 كلمة)",
+    "failed_at": "2026-11-30 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-11-30 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/cozy-earth-cyber-monday-sales-11-30-2026",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-11-30 13:00:46 UTC"
   }
 ]
