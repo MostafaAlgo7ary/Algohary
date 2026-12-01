@@ -880,5 +880,19 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (212 كلمة)",
     "failed_at": "2026-11-30 21:00:35 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "مقال المصدر قصير جدًا (249 كلمة)",
+    "failed_at": "2026-12-01 09:00:31 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-01 09:00:31 UTC"
   }
 ]

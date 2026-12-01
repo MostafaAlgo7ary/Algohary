@@ -1412,5 +1412,26 @@
     "section": "رياضة",
     "title": "(فشل) مقال المصدر قصير جدًا (212 كلمة)",
     "added_at": "2026-11-30 21:00:35 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+    "source": "The Verge",
+    "section": "تقنية",
+    "title": "(فشل) مقال المصدر قصير جدًا (249 كلمة)",
+    "added_at": "2026-12-01 09:00:31 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-01 09:00:31 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "title": "سوكيت آي تقود الهند لتطوير نموذج ذكاء اصطناعي",
+    "added_at": "2026-12-01 09:01:58 UTC"
   }
 ]
