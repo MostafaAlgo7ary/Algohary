@@ -908,5 +908,26 @@
     "section": "ألعاب",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-01 11:00:37 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/01/thailand-loses-160000-winter-seats-with-norse-atlantics-collapse/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-01 13:00:58 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/jelengrad-castle",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-01 13:00:58 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/travel-tuesday-hotel-deals-12-01-2026",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "مقال المصدر طويل جدًا (2388 كلمة)",
+    "failed_at": "2026-12-01 13:00:58 UTC"
   }
 ]
