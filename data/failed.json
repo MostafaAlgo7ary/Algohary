@@ -894,5 +894,19 @@
     "section": "تقنية",
     "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-01 09:00:31 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/hela-of-mice-magic-review",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-01 11:00:37 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-01 11:00:37 UTC"
   }
 ]
