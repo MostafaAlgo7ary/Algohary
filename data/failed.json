@@ -929,5 +929,26 @@
     "section": "سفر",
     "reason": "مقال المصدر طويل جدًا (2388 كلمة)",
     "failed_at": "2026-12-01 13:00:58 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/11/mary-tsai-stained-glass-wooden-stools/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-01 15:00:30 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/1/اسحرينى-وليد-سعد-يقدم-جرعة-رومانسية-بصوت-الكويتى-مطرف-المطرف/7639470",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-01 15:00:30 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/artnet-bulletin/wynwood-walls-grand-theft-auto-2843757",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-01 15:00:30 UTC"
   }
 ]
