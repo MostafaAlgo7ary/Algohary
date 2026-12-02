@@ -1006,5 +1006,26 @@
     "section": "سفر",
     "reason": "مقال المصدر طويل جدًا (4964 كلمة)",
     "failed_at": "2026-12-02 13:00:58 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/colossal-membership-2026-holiday-promo/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (172 كلمة)",
+    "failed_at": "2026-12-02 15:00:43 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/2/والدة-رامى-صبرى-نجمة-حفل-زفاف-ابنتها-صور/7640891",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (158 كلمة)",
+    "failed_at": "2026-12-02 15:00:45 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/artnet-bulletin/aaron-douglas-bennett-sothebys-dec-2-2844335",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-02 15:00:45 UTC"
   }
 ]
