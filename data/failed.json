@@ -1048,5 +1048,26 @@
     "section": "طعام",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-12-02 17:00:39 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/416940",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-02 21:00:27 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/904960/برشلونة-يستعيد-أولمو",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-02 21:00:27 UTC"
+  },
+  {
+    "link": "https://www.so3ody.com/news/226604/بث-مباشر-مباراة-مانشستر-يونايتد-اليوم-أمام-نيوكاسل-في-الدوري-الإنجليزي/كرة-عالمية?utm_source=urgent_bar",
+    "source": "So3ody",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (234 كلمة)",
+    "failed_at": "2026-12-02 21:00:27 UTC"
   }
 ]
