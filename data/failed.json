@@ -1027,5 +1027,26 @@
     "section": "فن",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-02 15:00:45 UTC"
+  },
+  {
+    "link": "https://www.eater.com/pre-shift/1005868/anti-ice-supper-club-roads-kingdoms-pre-shift",
+    "source": "Eater",
+    "section": "طعام",
+    "reason": "مقال المصدر طويل جدًا (1593 كلمة)",
+    "failed_at": "2026-12-02 17:00:39 UTC"
+  },
+  {
+    "link": "https://www.bonappetit.com/recipe/almond-croissant-crumb-cake",
+    "source": "Bon Appétit",
+    "section": "طعام",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-02 17:00:39 UTC"
+  },
+  {
+    "link": "https://www.thekitchn.com/smothered-chicken-recipe-review-23856838?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+    "source": "The Kitchn",
+    "section": "طعام",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-02 17:00:39 UTC"
   }
 ]
