@@ -1132,5 +1132,26 @@
     "section": "طعام",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-03 17:01:35 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-03 19:00:31 UTC"
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+    "source": "CNBC",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-03 19:00:31 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/3/أسعار-الفراخ-البيضاء-اليوم-الخميس-3-12-2026-فى-المنوفية/7641397",
+    "source": "اليوم السابع",
+    "section": "اقتصاد",
+    "reason": "مقال المصدر قصير جدًا (109 كلمة)",
+    "failed_at": "2026-12-03 19:00:33 UTC"
   }
 ]
