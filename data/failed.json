@@ -1069,5 +1069,26 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (234 كلمة)",
     "failed_at": "2026-12-02 21:00:27 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/03/hotels-chasing-ai-rankings-may-be-measuring-the-wrong-thing/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (159 كلمة)",
+    "failed_at": "2026-12-03 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/yates-mill",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-03 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/gifts-under-25-for-travelers",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-03 13:00:46 UTC"
   }
 ]
