@@ -1090,5 +1090,26 @@
     "section": "سفر",
     "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-03 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-03 15:00:41 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/3/كلاسيكيات-السينما-المصرية-تعود-إلى-الشاشة-الكبيرة-بنسخ-4K/7642008",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (191 كلمة)",
+    "failed_at": "2026-12-03 15:00:42 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/artnet-bulletin/mona-chalabi-artist-in-residence-december-3-2844116",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-03 15:00:42 UTC"
   }
 ]
