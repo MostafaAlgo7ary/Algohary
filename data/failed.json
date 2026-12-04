@@ -1174,5 +1174,26 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (73 كلمة)",
     "failed_at": "2026-12-03 21:00:38 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/04/inside-push-to-soften-new-york-travel-surveillance-pricing-bans/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (158 كلمة)",
+    "failed_at": "2026-12-04 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-04 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/the-best-places-to-go-in-the-us-in-2027",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-04 13:00:43 UTC"
   }
 ]
