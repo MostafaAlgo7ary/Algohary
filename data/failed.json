@@ -1223,5 +1223,19 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (113 كلمة)",
     "failed_at": "2026-12-04 21:00:27 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "كلمات لاتينية غير مسموحة: Level",
+    "failed_at": "2026-12-05 11:00:57 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-05 11:00:57 UTC"
   }
 ]
