@@ -1237,5 +1237,26 @@
     "section": "ألعاب",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-05 11:00:57 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (141 كلمة)",
+    "failed_at": "2026-12-05 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-05 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/the-stylish-jacket-that-should-be-in-every-travelers-wardrobe-this-season",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-05 13:00:43 UTC"
   }
 ]
