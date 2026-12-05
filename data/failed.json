@@ -1286,5 +1286,26 @@
     "section": "طعام",
     "reason": "مقال المصدر قصير جدًا (186 كلمة)",
     "failed_at": "2026-12-05 17:00:27 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/417223",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (150 كلمة)",
+    "failed_at": "2026-12-05 21:00:41 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906317/فيسينج..-موسم-إضافي-وراتب-أعلى",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (159 كلمة)",
+    "failed_at": "2026-12-05 21:00:41 UTC"
+  },
+  {
+    "link": "https://www.so3ody.com/news/226749/تشكيل-برشلونة-الرسمي-أمام-سيلتا-فيجو-في-الدوري-الإسباني/كرة-عالمية?utm_source=urgent_bar",
+    "source": "So3ody",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (133 كلمة)",
+    "failed_at": "2026-12-05 21:00:45 UTC"
   }
 ]
