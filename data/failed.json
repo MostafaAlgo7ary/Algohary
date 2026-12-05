@@ -1258,5 +1258,26 @@
     "section": "سفر",
     "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-05 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-05 15:00:31 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/5/زوجة-سامى-عبد-الحليم-تطالب-بالدعاء-لزوجها-من-داخل-المستشفى/7644152",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-05 15:00:31 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/market/isabella-ducrot-retrospective-market-2844218",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-05 15:00:31 UTC"
   }
 ]
