@@ -1363,5 +1363,26 @@
     "section": "سفر",
     "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-06 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/general-strike-2-matchbox-exhibition-joy-machine/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-06 15:00:38 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/6/الشاعر-محمود-رضوان-يشارك-بأغنيتين-فى-ألبوم-وسط-البلد-الجديد/7645289",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-06 15:00:38 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/market/sarah-suzuki-mca-chicago-director-industry-intel-dec-4-2845393",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-06 15:00:38 UTC"
   }
 ]
