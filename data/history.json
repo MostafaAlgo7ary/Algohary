@@ -1965,5 +1965,26 @@
     "section": "رياضة",
     "title": "(فشل) مقال المصدر قصير جدًا (133 كلمة)",
     "added_at": "2026-12-05 21:00:45 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "source": "The Verge",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-06 09:00:30 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-06 09:00:30 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "title": "أوبن إيه آي وأنثروبيك يعلنون عدم وجود تهديد فوري للشفرة",
+    "added_at": "2026-12-06 09:00:48 UTC"
   }
 ]
