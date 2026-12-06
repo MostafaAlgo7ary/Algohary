@@ -1342,5 +1342,26 @@
     "section": "ألعاب",
     "reason": "مقال المصدر طويل جدًا (1796 كلمة)",
     "failed_at": "2026-12-06 11:00:32 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (131 كلمة)",
+    "failed_at": "2026-12-06 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-06 13:00:46 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/gallery/best-winter-weekend-getaways-from-nyc",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-06 13:00:46 UTC"
   }
 ]
