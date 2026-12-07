@@ -2084,5 +2084,26 @@
     "section": "رياضة",
     "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
     "added_at": "2026-12-06 21:00:29 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+    "source": "The Verge",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-07 09:00:40 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-07 09:00:40 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "title": "إغلاق أي شيء لمنشئ التطبيقات الذكي بعد تقييم مئة مليون",
+    "added_at": "2026-12-07 09:00:55 UTC"
   }
 ]
