@@ -1419,5 +1419,26 @@
     "section": "تقنية",
     "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-07 09:00:40 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/07/the-forgotten-conference-that-changed-the-airline-industry/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (150 كلمة)",
+    "failed_at": "2026-12-07 13:00:41 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/son-long-pagoda",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-07 13:00:41 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/gallery/best-hotels-in-palm-springs",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (213 كلمة)",
+    "failed_at": "2026-12-07 13:00:42 UTC"
   }
 ]
