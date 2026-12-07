@@ -1461,5 +1461,19 @@
     "section": "فن",
     "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-07 15:00:29 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/417425",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (241 كلمة)",
+    "failed_at": "2026-12-07 21:00:42 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906402/كورينثيانز-يفاوض-الهلال",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (173 كلمة)",
+    "failed_at": "2026-12-07 21:00:43 UTC"
   }
 ]
