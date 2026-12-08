@@ -1566,5 +1566,19 @@
     "section": "اقتصاد",
     "reason": "مقال المصدر قصير جدًا (156 كلمة)",
     "failed_at": "2026-12-08 19:00:35 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/417490",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (107 كلمة)",
+    "failed_at": "2026-12-08 21:00:41 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906591/فوز-تاسع-يكرس-تفوق-الهلال-على-العين",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (163 كلمة)",
+    "failed_at": "2026-12-08 21:00:42 UTC"
   }
 ]
