@@ -1496,5 +1496,12 @@
     "section": "تقنية",
     "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-08 09:00:40 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-08 11:00:27 UTC"
   }
 ]
