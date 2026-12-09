@@ -1636,5 +1636,26 @@
     "section": "سفر",
     "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-09 13:00:40 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/visual-aids-day-without-art-book/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-09 15:00:37 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/9/نادر-عباسى-وشيرين-أحمد-من-كواليس-بروفة-حفل-المتحف-المصرى/7649327",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (160 كلمة)",
+    "failed_at": "2026-12-09 15:00:38 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/art-world/mark-leckey-venice-biennale-2847397",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-09 15:00:38 UTC"
   }
 ]
