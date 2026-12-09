@@ -1657,5 +1657,26 @@
     "section": "فن",
     "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-09 15:00:38 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: المقال المكتوب لا يتصل بقسم «اقتصاد»",
+    "failed_at": "2026-12-09 19:00:37 UTC"
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+    "source": "CNBC",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-09 19:00:37 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/9/البلطي-بكم-فى-السوق-أسعار-السمك-فى-القليوبية-اليوم-الأربعاء/7648891",
+    "source": "اليوم السابع",
+    "section": "اقتصاد",
+    "reason": "مقال المصدر قصير جدًا (182 كلمة)",
+    "failed_at": "2026-12-09 19:00:39 UTC"
   }
 ]
