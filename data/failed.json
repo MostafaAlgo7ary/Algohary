@@ -1580,5 +1580,19 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (163 كلمة)",
     "failed_at": "2026-12-08 21:00:42 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-09 09:00:33 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-09 09:00:33 UTC"
   }
 ]
