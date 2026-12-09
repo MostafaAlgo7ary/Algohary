@@ -1615,5 +1615,26 @@
     "section": "ألعاب",
     "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-09 11:02:00 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/09/wego-and-trip-com-see-india-and-china-as-the-gulfs-next-growth-markets/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (158 كلمة)",
+    "failed_at": "2026-12-09 13:00:40 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/chapel-of-st-dismas",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-09 13:00:40 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/go-big-or-go-home-why-2027-is-the-year-of-the-yolo-cation",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-09 13:00:40 UTC"
   }
 ]
