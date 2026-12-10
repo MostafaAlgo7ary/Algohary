@@ -1713,5 +1713,26 @@
     "section": "تقنية",
     "reason": "مقال المصدر طويل جدًا (1205 كلمة)",
     "failed_at": "2026-12-10 09:00:41 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-10 11:00:28 UTC"
+  },
+  {
+    "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+    "source": "Eurogamer",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-10 11:00:28 UTC"
+  },
+  {
+    "link": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+    "source": "PC Gamer",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-10 11:00:28 UTC"
   }
 ]
