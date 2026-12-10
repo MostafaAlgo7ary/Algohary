@@ -2490,5 +2490,26 @@
     "section": "ألعاب",
     "title": "(فشل) مادة المصدر قصيرة جدًا",
     "added_at": "2026-12-10 11:00:28 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
+    "source": "Skift",
+    "section": "سفر",
+    "title": "(فشل) مقال المصدر قصير جدًا (155 كلمة)",
+    "added_at": "2026-12-10 13:00:50 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/stone-knoll-henge",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-10 13:00:50 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/gallery/showstopping-new-orleans-hotels-to-stay-at-during-mardi-gras",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "title": "فنادق نيو أورلينز في ماردي غرا تجذب الزوار بأناقة",
+    "added_at": "2026-12-10 13:01:01 UTC"
   }
 ]

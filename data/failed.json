@@ -1734,5 +1734,19 @@
     "section": "ألعاب",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-10 11:00:28 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (155 كلمة)",
+    "failed_at": "2026-12-10 13:00:50 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/stone-knoll-henge",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-10 13:00:50 UTC"
   }
 ]
