@@ -1692,5 +1692,26 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (128 كلمة)",
     "failed_at": "2026-12-09 21:00:33 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-10 09:00:41 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-10 09:00:41 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "reason": "مقال المصدر طويل جدًا (1205 كلمة)",
+    "failed_at": "2026-12-10 09:00:41 UTC"
   }
 ]
