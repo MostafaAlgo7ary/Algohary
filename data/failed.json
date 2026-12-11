@@ -1874,5 +1874,26 @@
     "section": "طعام",
     "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-11 17:00:29 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/417738",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (81 كلمة)",
+    "failed_at": "2026-12-11 21:00:33 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906758/مجددا..-الأهلي-يختبر-إيبانيز-قبل-«الديربي»",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (112 كلمة)",
+    "failed_at": "2026-12-11 21:00:34 UTC"
+  },
+  {
+    "link": "https://talksport.com/football/4763454/andy-burnham-man-city-chiefs-dossier-published/",
+    "source": "TalkSport",
+    "section": "رياضة",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-11 21:00:34 UTC"
   }
 ]
