@@ -1818,5 +1818,19 @@
     "section": "تقنية",
     "reason": "كلمات لاتينية غير مسموحة: RCS",
     "failed_at": "2026-12-11 09:01:29 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/11/silent-livings-next-chapter-starts-with-the-land/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-11 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/stoney-hill-school",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-11 13:00:43 UTC"
   }
 ]
