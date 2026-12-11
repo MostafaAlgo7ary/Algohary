@@ -1853,5 +1853,26 @@
     "section": "فن",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-12-11 15:00:57 UTC"
+  },
+  {
+    "link": "https://www.eater.com/dining-out/1008462/the-best-and-worst-food-trends-2026",
+    "source": "Eater",
+    "section": "طعام",
+    "reason": "مقال المصدر طويل جدًا (1573 كلمة)",
+    "failed_at": "2026-12-11 17:00:29 UTC"
+  },
+  {
+    "link": "https://www.bonappetit.com/story/breaducation-baking-tools",
+    "source": "Bon Appétit",
+    "section": "طعام",
+    "reason": "مقال المصدر طويل جدًا (1605 كلمة)",
+    "failed_at": "2026-12-11 17:00:29 UTC"
+  },
+  {
+    "link": "https://www.thekitchn.com/chocolove-dark-chocolate-salted-caramel-bites-review-23856820?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+    "source": "The Kitchn",
+    "section": "طعام",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-11 17:00:29 UTC"
   }
 ]
