@@ -1832,5 +1832,26 @@
     "section": "سفر",
     "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-11 13:00:43 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/chris-wolston-wicker-chairs/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-11 15:00:56 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/11/الثقافة-السينمائية-يعرض-«الحلم»-احتفالًا-باليوم-العالمى-لمناهضة-العنف-ضد/7651703",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (209 كلمة)",
+    "failed_at": "2026-12-11 15:00:57 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/art-world/artnet-auctions-specialist-spotlight-december-2026-2848076",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-11 15:00:57 UTC"
   }
 ]
