@@ -2574,5 +2574,26 @@
     "section": "رياضة",
     "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
     "added_at": "2026-12-10 21:00:50 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+    "source": "The Verge",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-11 09:00:28 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-11 09:00:28 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "title": "(فشل) كلمات لاتينية غير مسموحة: RCS",
+    "added_at": "2026-12-11 09:01:29 UTC"
   }
 ]
