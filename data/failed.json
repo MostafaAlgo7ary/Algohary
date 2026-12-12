@@ -1909,5 +1909,26 @@
     "section": "تقنية",
     "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-12 09:00:31 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "كلمات لاتينية غير مسموحة: Coindar, Picarats",
+    "failed_at": "2026-12-12 11:01:38 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/zombie-games-2027/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-12 11:01:38 UTC"
+  },
+  {
+    "link": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+    "source": "Eurogamer",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 11:01:38 UTC"
   }
 ]
