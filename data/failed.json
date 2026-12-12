@@ -1972,5 +1972,26 @@
     "section": "فن",
     "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-12 15:00:29 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 19:00:25 UTC"
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+    "source": "CNBC",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: العنوان من موضوع آخر وليس من قسم «اقتصاد»",
+    "failed_at": "2026-12-12 19:00:25 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/12/تعرف-على-أسعار-البقوليات-بكفر-الشيخ-السبت-12-ديسمبر-2026/7652266",
+    "source": "اليوم السابع",
+    "section": "اقتصاد",
+    "reason": "مقال المصدر قصير جدًا (144 كلمة)",
+    "failed_at": "2026-12-12 19:00:26 UTC"
   }
 ]
