@@ -1930,5 +1930,26 @@
     "section": "ألعاب",
     "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-12 11:01:38 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 13:00:42 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 13:00:42 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/gallery/hotels-with-breathtaking-views-from-the-parthenon-to-the-sydney-opera-house",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (164 كلمة)",
+    "failed_at": "2026-12-12 13:00:42 UTC"
   }
 ]
