@@ -1951,5 +1951,26 @@
     "section": "سفر",
     "reason": "مقال المصدر قصير جدًا (164 كلمة)",
     "failed_at": "2026-12-12 13:00:42 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-12 15:00:29 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/12/زيندايا-تحسم-اختيارها-بين-سبايدر-مان-وجيمس-بوند-فمن-ستلجأ/7652393",
+    "source": "اليوم السابع",
+    "section": "فن",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 15:00:29 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/market/collectibles-old-masters-prices-2848030",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 15:00:29 UTC"
   }
 ]
