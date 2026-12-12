@@ -1895,5 +1895,19 @@
     "section": "رياضة",
     "reason": "خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-11 21:00:34 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "مقال المصدر قصير جدًا (178 كلمة)",
+    "failed_at": "2026-12-12 09:00:31 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-12 09:00:31 UTC"
   }
 ]
