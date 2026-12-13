@@ -2056,5 +2056,12 @@
     "section": "فن",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-12-13 15:00:30 UTC"
+  },
+  {
+    "link": "https://www.eater.com/cookbooks-eater-at-home/1005849/caroline-schiff-q-a-interview-daily-dessert",
+    "source": "Eater",
+    "section": "طعام",
+    "reason": "مقال المصدر طويل جدًا (1518 كلمة)",
+    "failed_at": "2026-12-13 17:00:32 UTC"
   }
 ]
