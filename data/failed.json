@@ -1,12 +1,5 @@
 [
   {
-    "link": "https://www.btolat.com/league/1051/wc_qualification_europe",
-    "source": "Btolat",
-    "section": "رياضة",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-12 13:18:59 UTC"
-  },
-  {
     "link": "https://www.btolat.com/league/1054/wc_qualification_southamerica",
     "source": "Btolat",
     "section": "رياضة",
@@ -2084,5 +2077,26 @@
     "section": "اقتصاد",
     "reason": "مقال المصدر قصير جدًا (201 كلمة)",
     "failed_at": "2026-12-13 19:00:34 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/417919",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (113 كلمة)",
+    "failed_at": "2026-12-13 21:00:29 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906770/العبود-وعباس-خارج-حسابات-النصر",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (140 كلمة)",
+    "failed_at": "2026-12-13 21:00:30 UTC"
+  },
+  {
+    "link": "https://www.so3ody.com/news/227122/بث-مباشر-مباراة-مانشستر-يونايتد-وكريستال-بالاس-اليوم-في-الدوري-الإنجليزي/كرة-عالمية?utm_source=urgent_bar",
+    "source": "So3ody",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (232 كلمة)",
+    "failed_at": "2026-12-13 21:00:38 UTC"
   }
 ]
