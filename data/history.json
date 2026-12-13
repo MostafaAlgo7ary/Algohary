@@ -2833,5 +2833,26 @@
     "section": "تقنية",
     "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
     "added_at": "2026-12-13 09:00:28 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/best-deals-for-december-12-2026",
+    "source": "IGN",
+    "section": "ألعاب",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-13 11:00:24 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-13 11:00:24 UTC"
+  },
+  {
+    "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+    "source": "Eurogamer",
+    "section": "ألعاب",
+    "title": "سايبربانك 2077 يضيف 18 معدلا إلى الاعتمادات",
+    "added_at": "2026-12-13 11:00:36 UTC"
   }
 ]
