@@ -2063,5 +2063,26 @@
     "section": "طعام",
     "reason": "مقال المصدر طويل جدًا (1518 كلمة)",
     "failed_at": "2026-12-13 17:00:32 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-13 19:00:33 UTC"
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+    "source": "CNBC",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-13 19:00:33 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/13/البوري-بكام-أسعار-الأسماك-بكفر-الشيخ-الأحد-13-ديسمبر-2026/7653411",
+    "source": "اليوم السابع",
+    "section": "اقتصاد",
+    "reason": "مقال المصدر قصير جدًا (201 كلمة)",
+    "failed_at": "2026-12-13 19:00:34 UTC"
   }
 ]
