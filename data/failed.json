@@ -1993,5 +1993,26 @@
     "section": "اقتصاد",
     "reason": "مقال المصدر قصير جدًا (144 كلمة)",
     "failed_at": "2026-12-12 19:00:26 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "مقال المصدر قصير جدًا (180 كلمة)",
+    "failed_at": "2026-12-13 09:00:28 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-13 09:00:28 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-13 09:00:28 UTC"
   }
 ]
