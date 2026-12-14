@@ -2945,5 +2945,26 @@
     "section": "رياضة",
     "title": "(فشل) مقال المصدر قصير جدًا (232 كلمة)",
     "added_at": "2026-12-13 21:00:38 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "source": "The Verge",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-14 09:00:36 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-14 09:00:36 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "title": "(فشل) مقال المصدر قصير جدًا (203 كلمة)",
+    "added_at": "2026-12-14 09:00:36 UTC"
   }
 ]

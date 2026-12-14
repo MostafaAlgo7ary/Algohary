@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.btolat.com/league/1054/wc_qualification_southamerica",
-    "source": "Btolat",
-    "section": "رياضة",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-12 14:19:15 UTC"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1031633/apple-tv-4k-4th-gen-review",
-    "source": "The Verge",
-    "section": "تقنية",
-    "reason": "كلمات لاتينية غير مسموحة: K",
-    "failed_at": "2026-11-12 14:31:15 UTC"
-  },
-  {
-    "link": "https://www.ign.com/articles/magic-the-gathering-marvel-super-heroes-play-booster-box-black-friday-deal",
-    "source": "IGN",
-    "section": "ألعاب",
-    "reason": "خطأ تقني: فشلت كل النماذج: Error code: 404 - {'error': {'message': 'The model `qwen/qwen3.6-27b` does not exis",
-    "failed_at": "2026-11-12 14:50:54 UTC"
-  },
-  {
     "link": "https://www.gamespot.com/articles/gta-6s-jason-can-live-his-best-life-by-drinking-a-beer-and-eating-a-donut-simultaneously/",
     "source": "GameSpot",
     "section": "ألعاب",
@@ -2098,5 +2077,26 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (232 كلمة)",
     "failed_at": "2026-12-13 21:00:38 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-14 09:00:36 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-14 09:00:36 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "reason": "مقال المصدر قصير جدًا (203 كلمة)",
+    "failed_at": "2026-12-14 09:00:36 UTC"
   }
 ]
