@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://skift.com/2026/11/11/playing-catch-up-can-american-close-the-gap-with-delta-and-united/",
-    "source": "Skift",
-    "section": "سفر",
-    "reason": "خطأ تقني: فشلت كل النماذج: Error code: 404 - {'error': {'message': 'The model `qwen/qwen3.6-27b` does not exis",
-    "failed_at": "2026-11-12 15:57:23 UTC"
-  },
-  {
-    "link": "https://skift.com/2026/11/11/delhis-smog-collides-with-indias-peak-tourism-season/",
-    "source": "Skift",
-    "section": "سفر",
-    "reason": "خطأ تقني: فشلت كل النماذج: Error code: 404 - {'error': {'message': 'The model `qwen/qwen3.6-27b` does not exis",
-    "failed_at": "2026-11-12 15:57:24 UTC"
-  },
-  {
-    "link": "https://skift.com/2026/11/11/visit-oslo-horror-musical-halfdan-video/",
-    "source": "Skift",
-    "section": "سفر",
-    "reason": "خطأ تقني: فشلت كل النماذج: Error code: 404 - {'error': {'message': 'The model `qwen/qwen3.6-27b` does not exis",
-    "failed_at": "2026-11-12 15:57:24 UTC"
-  },
-  {
     "link": "https://hyperallergic.com/160-000-hans-arp-sculpture-stolen-from-art-cologne/",
     "source": "Hyperallergic",
     "section": "فن",
@@ -2098,5 +2077,26 @@
     "section": "اقتصاد",
     "reason": "مقال المصدر قصير جدًا (169 كلمة)",
     "failed_at": "2026-12-14 19:00:38 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/418011",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-14 21:00:32 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906764/الهلال-من-«الماجدية»-إلى-القصيم",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (126 كلمة)",
+    "failed_at": "2026-12-14 21:00:33 UTC"
+  },
+  {
+    "link": "https://www.so3ody.com/news/227164/دومبيا-يطرق-أبواب-العودة-وتحديد-موعد-مشاركته-مع-الاتحاد/كرة-سعودية?utm_source=urgent_bar",
+    "source": "So3ody",
+    "section": "رياضة",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-14 21:00:33 UTC"
   }
 ]
