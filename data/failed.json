@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.eater.com/dining-out/993553/best-chef-eater-awards-2026",
-    "source": "Eater",
-    "section": "طعام",
-    "reason": "مقال المصدر طويل جدًا (1514 كلمة)",
-    "failed_at": "2026-11-13 02:18:23 UTC"
-  },
-  {
-    "link": "https://www.eater.com/dining-out/999152/new-anticipated-restaurants-2027",
-    "source": "Eater",
-    "section": "طعام",
-    "reason": "عدد كلمات المقال 994 والمطلوب 830 بالضبط: احذف 164 كلمة",
-    "failed_at": "2026-11-13 02:19:47 UTC"
-  },
-  {
-    "link": "https://www.eater.com/maps/eater-awards-2026-best-new-restaurants-bars-bakeries",
-    "source": "Eater",
-    "section": "طعام",
-    "reason": "مقال المصدر طويل جدًا (4868 كلمة)",
-    "failed_at": "2026-11-13 02:19:47 UTC"
-  },
-  {
     "link": "https://www.eater.com/awards-season/998589/worlds-50-best-restaurants-2026-full-list-of-winners",
     "source": "Eater",
     "section": "طعام",
@@ -2098,5 +2077,26 @@
     "section": "ألعاب",
     "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-15 11:00:24 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/15/ryanair-quits-europes-biggest-airline-lobby-as-rivalries-boil-over/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (138 كلمة)",
+    "failed_at": "2026-12-15 13:00:55 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/a-seance-with-victor",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-15 13:00:55 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/gallery/gold-list-asia-hotels",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (158 كلمة)",
+    "failed_at": "2026-12-15 13:00:56 UTC"
   }
 ]
