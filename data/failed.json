@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.eater.com/awards-season/998589/worlds-50-best-restaurants-2026-full-list-of-winners",
-    "source": "Eater",
-    "section": "طعام",
-    "reason": "فقرات أطول من 90 كلمة؛ قسّمها إلى فقرات قصيرة؛ عدد كلمات المقال 869 والمطلوب 858 بالضبط: احذف 11 كلمة",
-    "failed_at": "2026-11-13 02:23:06 UTC"
-  },
-  {
-    "link": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "section": "اقتصاد",
-    "reason": "عدد كلمات المقال 809 والمطلوب 888 بالضبط: أضف 79 كلمة",
-    "failed_at": "2026-11-13 03:27:41 UTC"
-  },
-  {
-    "link": "https://www.cnbc.com/2026/11/12/star-wars-cosm-dome-screenings.html",
-    "source": "CNBC",
-    "section": "اقتصاد",
-    "reason": "عدد كلمات المقال 597 والمطلوب 587 بالضبط: احذف 10 كلمة",
-    "failed_at": "2026-11-13 03:37:12 UTC"
-  },
-  {
     "link": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "section": "اقتصاد",
@@ -2098,5 +2077,26 @@
     "section": "سفر",
     "reason": "مقال المصدر قصير جدًا (158 كلمة)",
     "failed_at": "2026-12-15 13:00:56 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/",
+    "source": "Colossal",
+    "section": "فن",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-15 15:00:58 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/market/sothebys-guennol-hippo-auction-2849695",
+    "source": "Artnet News",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-15 15:00:58 UTC"
+  },
+  {
+    "link": "https://www.artnews.com/art-news/news/cleveland-museum-art-director-william-griswold-to-retire-1234810514/",
+    "source": "ARTnews",
+    "section": "فن",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-15 15:00:58 UTC"
   }
 ]
