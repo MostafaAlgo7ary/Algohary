@@ -3064,5 +3064,26 @@
     "section": "رياضة",
     "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
     "added_at": "2026-12-14 21:00:33 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+    "source": "The Verge",
+    "section": "تقنية",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-15 09:00:27 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "title": "(فشل) مادة المصدر قصيرة جدًا",
+    "added_at": "2026-12-15 09:00:27 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "title": "غوغل تبيع وحدات معالجة رسومية مهجورة من مايكروسوفت",
+    "added_at": "2026-12-15 09:00:37 UTC"
   }
 ]
