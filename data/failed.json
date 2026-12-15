@@ -1,19 +1,5 @@
 [
   {
-    "link": "https://www.eater.com/dining-out/993548/best-new-bakeries-2026-eater-awards",
-    "source": "Eater",
-    "section": "طعام",
-    "reason": "مقال المصدر طويل جدًا (1417 كلمة)",
-    "failed_at": "2026-11-13 02:18:22 UTC"
-  },
-  {
-    "link": "https://www.eater.com/dining-out/993551/best-dishes-eater-awards-2026",
-    "source": "Eater",
-    "section": "طعام",
-    "reason": "مقال المصدر طويل جدًا (1347 كلمة)",
-    "failed_at": "2026-11-13 02:18:23 UTC"
-  },
-  {
     "link": "https://www.eater.com/dining-out/993553/best-chef-eater-awards-2026",
     "source": "Eater",
     "section": "طعام",
@@ -2098,5 +2084,19 @@
     "section": "تقنية",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-15 09:00:27 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-15 11:00:24 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-15 11:00:24 UTC"
   }
 ]
