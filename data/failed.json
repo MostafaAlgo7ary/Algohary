@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.thisiscolossal.com/2026/11/sky-glabush-landscape-paintings/",
-    "source": "Colossal",
-    "section": "فن",
-    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
-    "failed_at": "2026-11-13 08:41:58 UTC"
-  },
-  {
-    "link": "https://www.bonappetit.com/gallery/most-saved-recipes-november-2026",
-    "source": "Bon Appétit",
-    "section": "طعام",
-    "reason": "ممنوع ذكر المصدر أو الإسناد لمؤسسة إعلامية: «بون أبيتي» | «بون أبيتي» | «بون أبيتي» | «بون أبيتي»",
-    "failed_at": "2026-11-13 10:24:10 UTC"
-  },
-  {
-    "link": "https://www.thekitchn.com/hexclad-black-friday-sale-2026-23853977?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
-    "source": "The Kitchn",
-    "section": "طعام",
-    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
-    "failed_at": "2026-11-13 10:24:10 UTC"
-  },
-  {
     "link": "https://www.theverge.com/news/1033489/faa-ground-stop",
     "source": "The Verge",
     "section": "تقنية",
@@ -2098,5 +2077,26 @@
     "section": "اقتصاد",
     "reason": "مقال المصدر قصير جدًا (122 كلمة)",
     "failed_at": "2026-12-15 19:00:34 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/418076",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (107 كلمة)",
+    "failed_at": "2026-12-15 21:00:31 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906769/الاتحاد-والأهلي..-بيع-26200-تذكرة-قبل-الديربي",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (152 كلمة)",
+    "failed_at": "2026-12-15 21:00:31 UTC"
+  },
+  {
+    "link": "https://www.so3ody.com/Competitions/413/كأس-رابطة-الأندية-الإنجليزية",
+    "source": "So3ody",
+    "section": "رياضة",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-15 21:00:33 UTC"
   }
 ]
