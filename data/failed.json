@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.theverge.com/news/1033489/faa-ground-stop",
-    "source": "The Verge",
-    "section": "تقنية",
-    "reason": "كلمات لاتينية غير مسموحة: L3Harris",
-    "failed_at": "2026-11-14 07:16:50 UTC"
-  },
-  {
-    "link": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-    "source": "Ars Technica",
-    "section": "تقنية",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-14 07:16:50 UTC"
-  },
-  {
-    "link": "https://techcrunch.com/2026/11/13/amazons-new-kindle-colorsoft-is-a-premium-e-reader-with-a-premium-price/",
-    "source": "TechCrunch",
-    "section": "تقنية",
-    "reason": "كلمات لاتينية غير مسموحة: microSD",
-    "failed_at": "2026-11-14 07:18:04 UTC"
-  },
-  {
     "link": "https://hyperallergic.com/11-14-26-weekly-newsletter-2/",
     "source": "Hyperallergic",
     "section": "فن",
@@ -2098,5 +2077,26 @@
     "section": "رياضة",
     "reason": "مادة المصدر قصيرة جدًا",
     "failed_at": "2026-12-15 21:00:33 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "مقال المصدر طويل جدًا (1428 كلمة)",
+    "failed_at": "2026-12-16 11:00:38 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-16 11:00:38 UTC"
+  },
+  {
+    "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+    "source": "Eurogamer",
+    "section": "ألعاب",
+    "reason": "خارج القسم: العنوان من موضوع آخر وليس من قسم «ألعاب»",
+    "failed_at": "2026-12-16 11:00:38 UTC"
   }
 ]
