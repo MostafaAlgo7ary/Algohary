@@ -3260,5 +3260,26 @@
     "section": "سفر",
     "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
     "added_at": "2026-12-16 13:00:47 UTC"
+  },
+  {
+    "link": "https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/",
+    "source": "Colossal",
+    "section": "فن",
+    "title": "(فشل) مقال المصدر قصير جدًا (89 كلمة)",
+    "added_at": "2026-12-16 15:00:46 UTC"
+  },
+  {
+    "link": "https://news.artnet.com/market/jane-lombard-gallery-design-2850016",
+    "source": "Artnet News",
+    "section": "فن",
+    "title": "(فشل) مادة المصدر قصيرة جدًا",
+    "added_at": "2026-12-16 15:00:46 UTC"
+  },
+  {
+    "link": "https://www.artnews.com/art-news/news/painter-sues-hallmark-christmas-movie-portrait-1234810872/",
+    "source": "ARTnews",
+    "section": "فن",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-16 15:00:46 UTC"
   }
 ]
