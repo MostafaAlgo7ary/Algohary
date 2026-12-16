@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-    "source": "TechCrunch",
-    "section": "تقنية",
-    "reason": "مقال المصدر طويل جدًا (1263 كلمة)",
-    "failed_at": "2026-11-15 23:18:43 UTC"
-  },
-  {
-    "link": "https://www.ign.com/articles/best-deals-for-november-15-2026",
-    "source": "IGN",
-    "section": "ألعاب",
-    "reason": "مقال المصدر قصير جدًا (115 كلمة)",
-    "failed_at": "2026-11-16 04:00:09 UTC"
-  },
-  {
-    "link": "https://www.gamespot.com/articles/gta-6-is-like-the-olympics-a-rare-cultural-moment-with-massive-ripple-effects/",
-    "source": "GameSpot",
-    "section": "ألعاب",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-16 04:00:09 UTC"
-  },
-  {
     "link": "https://hyperallergic.com/why-is-the-whitney-museum-selling-a-de-kooning-painting/",
     "source": "Hyperallergic",
     "section": "فن",
@@ -2098,5 +2077,26 @@
     "section": "فن",
     "reason": "خارج القسم: لا كلمات تدل على قسم «فن» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-16 15:00:46 UTC"
+  },
+  {
+    "link": "https://www.eater.com/dining-out/1009407/eater-staff-2026-best-restaurant-moments",
+    "source": "Eater",
+    "section": "طعام",
+    "reason": "مقال المصدر طويل جدًا (2389 كلمة)",
+    "failed_at": "2026-12-16 17:00:31 UTC"
+  },
+  {
+    "link": "https://www.bonappetit.com/story/qween-jean-black-trans-liberation-kitchen-nyc-holiday-feast",
+    "source": "Bon Appétit",
+    "section": "طعام",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-16 17:00:31 UTC"
+  },
+  {
+    "link": "https://www.thekitchn.com/cookie-tools-roundup-23860811?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+    "source": "The Kitchn",
+    "section": "طعام",
+    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
+    "failed_at": "2026-12-16 17:00:31 UTC"
   }
 ]
