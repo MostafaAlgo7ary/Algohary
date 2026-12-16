@@ -1,19 +1,5 @@
 [
   {
-    "link": "https://hyperallergic.com/why-is-the-whitney-museum-selling-a-de-kooning-painting/",
-    "source": "Hyperallergic",
-    "section": "فن",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-16 22:41:17 UTC"
-  },
-  {
-    "link": "https://www.thisiscolossal.com/2026/11/paper-trail-animal-don-hertzfeldt/",
-    "source": "Colossal",
-    "section": "فن",
-    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
-    "failed_at": "2026-11-16 22:41:18 UTC"
-  },
-  {
     "link": "https://skift.com/2026/11/18/lola-ceo-steve-hafner-on-metas-muse-the-more-they-scale-the-more-money-they-will-lose/",
     "source": "Skift",
     "section": "سفر",
@@ -2098,5 +2084,19 @@
     "section": "طعام",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-12-16 17:00:31 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/418151",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «رياضة» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-16 21:00:31 UTC"
+  },
+  {
+    "link": "https://www.arriyadiyah.com/906757/الخليفة-المحافظات-تزخر-بالمواهب",
+    "source": "Arriyadiyah",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (142 كلمة)",
+    "failed_at": "2026-12-16 21:00:32 UTC"
   }
 ]
