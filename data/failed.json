@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://hyperallergic.com/11-14-26-weekly-newsletter-2/",
-    "source": "Hyperallergic",
-    "section": "فن",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-14 23:33:41 UTC"
-  },
-  {
-    "link": "https://www.thisiscolossal.com/2026/11/the-sacred-ordinary-1504-birmingham-civil-rights/",
-    "source": "Colossal",
-    "section": "فن",
-    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
-    "failed_at": "2026-11-14 23:33:41 UTC"
-  },
-  {
-    "link": "https://www.bonappetit.com/story/food-diary-server-toronto-ontario",
-    "source": "Bon Appétit",
-    "section": "طعام",
-    "reason": "مقال المصدر طويل جدًا (1736 كلمة)",
-    "failed_at": "2026-11-15 04:00:09 UTC"
-  },
-  {
     "link": "https://www.thekitchn.com/no-bake-pumpkin-cream-pie-recipe-23847395?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
     "source": "The Kitchn",
     "section": "طعام",
@@ -2098,5 +2077,26 @@
     "section": "ألعاب",
     "reason": "خارج القسم: العنوان من موضوع آخر وليس من قسم «ألعاب»",
     "failed_at": "2026-12-16 11:00:38 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/16/ascott-rides-out-the-gulf-slump-on-corporate-long-stays/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-16 13:00:47 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/historic-redstone-test-stand",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-16 13:00:47 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/runa-simi-showcases-a-side-of-cusco-peru-that-few-travelers-ever-see",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-16 13:00:47 UTC"
   }
 ]

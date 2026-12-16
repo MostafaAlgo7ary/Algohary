@@ -3239,5 +3239,26 @@
     "section": "ألعاب",
     "title": "(فشل) خارج القسم: العنوان من موضوع آخر وليس من قسم «ألعاب»",
     "added_at": "2026-12-16 11:00:38 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/16/ascott-rides-out-the-gulf-slump-on-corporate-long-stays/",
+    "source": "Skift",
+    "section": "سفر",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-16 13:00:47 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/historic-redstone-test-stand",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-16 13:00:47 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/runa-simi-showcases-a-side-of-cusco-peru-that-few-travelers-ever-see",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "title": "(فشل) خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "added_at": "2026-12-16 13:00:47 UTC"
   }
 ]
