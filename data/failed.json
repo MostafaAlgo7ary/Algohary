@@ -1,12 +1,5 @@
 [
   {
-    "link": "https://hyperallergic.com/is-gta-vi-the-art-miami-deserves/",
-    "source": "Hyperallergic",
-    "section": "فن",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-21 07:54:15 UTC"
-  },
-  {
     "link": "https://www.thisiscolossal.com/2026/11/sheena-liam-the-unbearable-lightness-embroideries/",
     "source": "Colossal",
     "section": "فن",
@@ -2098,5 +2091,12 @@
     "section": "ألعاب",
     "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-17 11:00:28 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/17/airlines-and-airports-warn-europes-border-crisis-is-far-from-over/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (140 كلمة)",
+    "failed_at": "2026-12-17 13:00:45 UTC"
   }
 ]
