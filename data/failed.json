@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://skift.com/2026/11/18/lola-ceo-steve-hafner-on-metas-muse-the-more-they-scale-the-more-money-they-will-lose/",
-    "source": "Skift",
-    "section": "سفر",
-    "reason": "مقال المصدر قصير جدًا (73 كلمة)",
-    "failed_at": "2026-11-18 21:02:25 UTC"
-  },
-  {
-    "link": "https://hyperallergic.com/georgia-okeeffe-painting-found-in-nyc-closet-sells-for-4-9m/",
-    "source": "Hyperallergic",
-    "section": "فن",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-19 02:54:23 UTC"
-  },
-  {
-    "link": "https://www.thisiscolossal.com/2026/11/sylvain-lefebvre-oil-paintings-marbled-paper/",
-    "source": "Colossal",
-    "section": "فن",
-    "reason": "مقال المصدر قصير جدًا (0 كلمة)",
-    "failed_at": "2026-11-19 02:54:23 UTC"
-  },
-  {
     "link": "https://www.bbc.co.uk/news/articles/cj4gnpzll020o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "section": "اقتصاد",
@@ -2098,5 +2077,26 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (142 كلمة)",
     "failed_at": "2026-12-16 21:00:32 UTC"
+  },
+  {
+    "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+    "source": "The Verge",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-17 09:00:32 UTC"
+  },
+  {
+    "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+    "source": "Ars Technica",
+    "section": "تقنية",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «تقنية» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-17 09:00:32 UTC"
+  },
+  {
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "TechCrunch",
+    "section": "تقنية",
+    "reason": "كلمات لاتينية غير مسموحة: Cursor, Luma, Runway, Soul؛ صياغة مترجمة حرفيًا («تم/يتم + مصدر» ترجمة حرفية للمبني للمجهول؛ استخدم فعلًا مبنيًا للمجهول أو فاعلًا صريحًا («أُطلقت اللعبة» لا «تم إطلاق اللعبة»)): «تم تحويل» | «يتم اختبار» | «يتم إضافة»",
+    "failed_at": "2026-12-17 09:02:14 UTC"
   }
 ]
