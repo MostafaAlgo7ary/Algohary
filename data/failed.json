@@ -1,12 +1,5 @@
 [
   {
-    "link": "https://www.btolat.com/news/416330",
-    "source": "Btolat",
-    "section": "رياضة",
-    "reason": "مقال المصدر قصير جدًا (59 كلمة)",
-    "failed_at": "2026-11-25 21:23:20 UTC"
-  },
-  {
     "link": "https://www.arriyadiyah.com/904952/بديل-بيدرو..-20-مرشحا",
     "source": "Arriyadiyah",
     "section": "رياضة",
@@ -2098,5 +2091,12 @@
     "section": "طعام",
     "reason": "خارج القسم: لا كلمات تدل على قسم «طعام» في العنوان أو بداية الخبر",
     "failed_at": "2026-12-17 17:01:03 UTC"
+  },
+  {
+    "link": "https://www.btolat.com/news/418219",
+    "source": "Btolat",
+    "section": "رياضة",
+    "reason": "مقال المصدر قصير جدًا (96 كلمة)",
+    "failed_at": "2026-12-17 21:00:26 UTC"
   }
 ]
