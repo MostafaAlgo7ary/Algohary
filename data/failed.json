@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.bbc.co.uk/news/articles/cj4gnpzll020o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "section": "اقتصاد",
-    "reason": "مقال المصدر طويل جدًا (1492 كلمة)",
-    "failed_at": "2026-11-19 19:23:10 UTC"
-  },
-  {
-    "link": "https://www.ign.com/articles/gta-6-has-only-been-out-for-a-day-and-people-are-already-asking-take-twos-boss-about-gta-7",
-    "source": "IGN",
-    "section": "ألعاب",
-    "reason": "كلمات لاتينية غير مسموحة: TBPN",
-    "failed_at": "2026-11-20 18:11:57 UTC"
-  },
-  {
-    "link": "https://www.gamespot.com/articles/gta-6-is-crashing-on-some-ps5s-with-ce-108255-1-error-code/",
-    "source": "GameSpot",
-    "section": "ألعاب",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-20 18:11:58 UTC"
-  },
-  {
     "link": "https://hyperallergic.com/is-gta-vi-the-art-miami-deserves/",
     "source": "Hyperallergic",
     "section": "فن",
@@ -2098,5 +2077,26 @@
     "section": "تقنية",
     "reason": "كلمات لاتينية غير مسموحة: Cursor, Luma, Runway, Soul؛ صياغة مترجمة حرفيًا («تم/يتم + مصدر» ترجمة حرفية للمبني للمجهول؛ استخدم فعلًا مبنيًا للمجهول أو فاعلًا صريحًا («أُطلقت اللعبة» لا «تم إطلاق اللعبة»)): «تم تحويل» | «يتم اختبار» | «يتم إضافة»",
     "failed_at": "2026-12-17 09:02:14 UTC"
+  },
+  {
+    "link": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+    "source": "IGN",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-17 11:00:28 UTC"
+  },
+  {
+    "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+    "source": "GameSpot",
+    "section": "ألعاب",
+    "reason": "مادة المصدر قصيرة جدًا",
+    "failed_at": "2026-12-17 11:00:28 UTC"
+  },
+  {
+    "link": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+    "source": "Eurogamer",
+    "section": "ألعاب",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «ألعاب» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-17 11:00:28 UTC"
   }
 ]
