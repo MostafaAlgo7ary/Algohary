@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-    "source": "Ars Technica",
-    "section": "تقنية",
-    "reason": "مادة المصدر قصيرة جدًا",
-    "failed_at": "2026-11-26 11:45:13 UTC"
-  },
-  {
-    "link": "https://www.thisiscolossal.com/2026/11/december-2026-opportunities-open-calls-residencies-grants-for-artists/",
-    "source": "Colossal",
-    "section": "فن",
-    "reason": "مقال المصدر طويل جدًا (1863 كلمة)",
-    "failed_at": "2026-11-26 12:01:46 UTC"
-  },
-  {
-    "link": "https://www.btolat.com/news/416356",
-    "source": "Btolat",
-    "section": "رياضة",
-    "reason": "مقال المصدر قصير جدًا (127 كلمة)",
-    "failed_at": "2026-11-26 12:11:25 UTC"
-  },
-  {
     "link": "https://www.arriyadiyah.com/904954/البريكان-يعود..-ويطير-من-الدوحة",
     "source": "Arriyadiyah",
     "section": "رياضة",
@@ -2098,5 +2077,26 @@
     "section": "فن",
     "reason": "مقال المصدر قصير جدًا (0 كلمة)",
     "failed_at": "2026-12-18 15:00:35 UTC"
+  },
+  {
+    "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "section": "اقتصاد",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «اقتصاد» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-18 19:00:24 UTC"
+  },
+  {
+    "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+    "source": "CNBC",
+    "section": "اقتصاد",
+    "reason": "مقال المصدر طويل جدًا (1568 كلمة)",
+    "failed_at": "2026-12-18 19:00:24 UTC"
+  },
+  {
+    "link": "https://m.youm7.com/story/2026/12/18/الفراولة-بكام-أسعار-الفاكهة-بأسواق-القليوبية-اليوم-الجمعة-18-12/7659871",
+    "source": "اليوم السابع",
+    "section": "اقتصاد",
+    "reason": "مقال المصدر قصير جدًا (134 كلمة)",
+    "failed_at": "2026-12-18 19:00:25 UTC"
   }
 ]
