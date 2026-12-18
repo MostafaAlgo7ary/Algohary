@@ -1,26 +1,5 @@
 [
   {
-    "link": "https://www.arriyadiyah.com/904952/بديل-بيدرو..-20-مرشحا",
-    "source": "Arriyadiyah",
-    "section": "رياضة",
-    "reason": "مقال المصدر قصير جدًا (186 كلمة)",
-    "failed_at": "2026-11-25 21:23:20 UTC"
-  },
-  {
-    "link": "https://www.so3ody.com/news/226293/بث-مباشر-مباراة-باريس-سان-جيرمان-وروما-اليوم-في-دوري-أبطال-أوروبا/كرة-عالمية?utm_source=urgent_bar",
-    "source": "So3ody",
-    "section": "رياضة",
-    "reason": "مقال المصدر قصير جدًا (182 كلمة)",
-    "failed_at": "2026-11-25 21:23:21 UTC"
-  },
-  {
-    "link": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-    "source": "The Verge",
-    "section": "تقنية",
-    "reason": "مقال المصدر قصير جدًا (159 كلمة)",
-    "failed_at": "2026-11-26 00:05:14 UTC"
-  },
-  {
     "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
     "source": "Ars Technica",
     "section": "تقنية",
@@ -2098,5 +2077,26 @@
     "section": "رياضة",
     "reason": "مقال المصدر قصير جدًا (96 كلمة)",
     "failed_at": "2026-12-17 21:00:26 UTC"
+  },
+  {
+    "link": "https://skift.com/2026/12/18/megaevents-calendar-2027-us-inbound-tourism/",
+    "source": "Skift",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (161 كلمة)",
+    "failed_at": "2026-12-18 13:00:38 UTC"
+  },
+  {
+    "link": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
+    "source": "Atlas Obscura",
+    "section": "سفر",
+    "reason": "مقال المصدر قصير جدًا (100 كلمة)",
+    "failed_at": "2026-12-18 13:00:38 UTC"
+  },
+  {
+    "link": "https://www.cntraveler.com/story/where-to-eat-stay-and-play-to-make-the-most-of-artistic-paris",
+    "source": "Conde Nast Traveler",
+    "section": "سفر",
+    "reason": "خارج القسم: لا كلمات تدل على قسم «سفر» في العنوان أو بداية الخبر",
+    "failed_at": "2026-12-18 13:00:38 UTC"
   }
 ]
